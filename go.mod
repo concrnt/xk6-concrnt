@@ -1,6 +1,6 @@
 module github.com/concrnt/xk6-concrnt
 
-go 1.26.5
+go 1.27.4
 
 require (
 	github.com/btcsuite/btcd/btcutil v1.2.0
