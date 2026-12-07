@@ -4,14 +4,15 @@ go 1.27.4
 
 require (
 	github.com/btcsuite/btcd/btcutil v1.2.0
-	github.com/concrnt/concrnt v1.12.3
-	github.com/ethereum/go-ethereum v1.17.10
+	github.com/concrnt/concrnt v1.12.7
+	github.com/ethereum/go-ethereum v1.17.11
 	github.com/google/uuid v1.6.0
 	go.k6.io/k6 v1.8.3
 	golang.org/x/crypto v0.59.0
 )
 
 require (
+	github.com/0xPolygonHermez/zisk/ziskasm/lang/go v0.0.0-20261103142117-f557332704da // indirect
 	github.com/ProjectZKM/Ziren/crates/go-runtime/zkvm_runtime v0.0.0-20251001021608-1fe7b43fc4d6 // indirect
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
